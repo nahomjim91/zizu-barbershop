@@ -6,12 +6,12 @@ Website design for a men's barbershop in downtown Winnipeg. Bold type, black and
 
 ## Features
 
-- Services, gallery, reviews and location on one page
+- Services, gallery and location on one page
 - Sticky booking button
 - Structured data and page details for local search
 - Scroll and reveal animations
 
-The booking link and reviews are placeholders until the shop provides its own.
+The booking link is a placeholder until the shop provides its own.
 
 ## Built with
 
