@@ -1,6 +1,5 @@
 import StickyBookingCTA from "./StickyBookingCTA";
 import HeroSection from "./HeroSection";
-import SocialProofSection from "./SocialProofSection";
 import ServicesSection from "./ServicesSection";
 import BookingBanner from "./BookingBanner";
 import IdentitySection from "./IdentitySection";
@@ -19,28 +18,25 @@ export default function Home() {
       {/* 1 — Hero */}
       <HeroSection />
 
-      {/* 2 — Social Proof */}
-      <SocialProofSection />
-
-      {/* 3 — Services */}
+      {/* 2 — Services */}
       <ServicesSection />
 
-      {/* 4 — Booking Banner (between services and identity) */}
+      {/* 3 — Booking Banner (between services and identity) */}
       <BookingBanner />
 
-      {/* 5 — Alpha Identity */}
+      {/* 4 — Alpha Identity */}
       <IdentitySection />
 
-      {/* 6 — Gallery */}
+      {/* 5 — Gallery */}
       <GallerySection />
 
-      {/* 7 — Lead Capture (Squarespace CTA with bg image) */}
+      {/* 6 — Lead Capture (Squarespace CTA with bg image) */}
       <LeadCaptureSection />
 
-      {/* 8 — Location */}
+      {/* 7 — Location */}
       <LocationSection />
 
-      {/* 9 — Final CTA */}
+      {/* 8 — Final CTA */}
       <FinalCTASection />
 
       <Footer />

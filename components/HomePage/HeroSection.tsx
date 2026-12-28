@@ -51,15 +51,6 @@ export default function HeroSection() {
           Book Your Cut Now
         </motion.a>
       </motion.div>
-
-      {/* Diagonal Divider */}
-      <svg
-        className="absolute bottom-0 left-0 w-full h-24 text-white"
-        viewBox="0 0 1200 120"
-        preserveAspectRatio="none"
-      >
-        <path d="M0,50 L1200,0 L1200,120 L0,120 Z" fill="currentColor" />
-      </svg>
     </section>
   );
 }
