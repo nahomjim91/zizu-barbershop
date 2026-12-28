@@ -3,7 +3,6 @@
  *
  * Implements:
  *  - LocalBusiness (BarberShop subtype) — Google Maps / Local Pack
- *  - AggregateRating — Star rating rich results
  *  - OpeningHoursSpecification — Hours in Knowledge Panel
  *  - Service items — Rich service listings
  *
@@ -75,15 +74,6 @@ export const localBusinessSchema = {
       closes: "18:00",
     },
   ],
-
-  // ─── Aggregate Rating ──────────────────────────────────────────────────────
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.2",
-    reviewCount: "100",
-    bestRating: "5",
-    worstRating: "1",
-  },
 
   // ─── Services ─────────────────────────────────────────────────────────────
   hasOfferCatalog: {
